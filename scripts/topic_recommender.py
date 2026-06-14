@@ -1,0 +1,1 @@
+/home/agentuser/.hermes/skills/wechat-topic-recommender/scripts/topic_recommender.py

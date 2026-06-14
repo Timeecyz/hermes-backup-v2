@@ -1,0 +1,1 @@
+/home/agentuser/.hermes/skills/wechat-hot-topic-radar/scripts/hot_topic_radar.py
