@@ -1,6 +1,6 @@
-import urllib.request, json
+import os, urllib.request, json
 
-NOTION_API_KEY = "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"
+NOTION_API_KEY = os.environ.get("NOTION_API_KEY", os.environ.get("NOTION_TOKEN", ""))
 
 PAGE_ID = "36ccd9aa-41cc-812c-b890-ea8ddc8e6323"
 TODO_BLOCK = "36ccd9aa-41cc-81f9-aa8f-dc144f7769ba"

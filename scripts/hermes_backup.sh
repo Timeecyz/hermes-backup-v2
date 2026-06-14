@@ -6,7 +6,7 @@ set -e
 
 HERMES_HOME="$HOME/.hermes"
 BACKUP_REPO="/tmp/hermes-backup-repo"
-GITHUB_TOKEN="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"
+GITHUB_TOKEN="${GITHUB_TOKEN:-}"
 REPO_URL="https://${GITHUB_TOKEN}@github.com/Timeecyz/hermes-backup.git"
 
 BACKUP_DATE=$(date +%Y%m%d_%H%M%S)

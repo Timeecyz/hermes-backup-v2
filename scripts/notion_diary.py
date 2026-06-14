@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 import subprocess, json, time, ssl
 
-NOTION_TOKEN = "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"
+import os
+NOTION_TOKEN = os.environ.get("NOTION_TOKEN", "")
 NEW_PAGE_ID = "374cd9aa-41cc-81ac-9ac2-f7e64ea1bac9"
 TEMPLATE_PAGE_ID = "34acd9aa-41cc-8194-8639-cae39559b759"
 

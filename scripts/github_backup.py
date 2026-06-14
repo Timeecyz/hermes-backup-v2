@@ -3,7 +3,8 @@
 import os, json, base64, subprocess
 from pathlib import Path
 
-TOKEN = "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"
+import os
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
 REPO = "Timeecyz/hermes-backup"
 BRANCH = "master"
 

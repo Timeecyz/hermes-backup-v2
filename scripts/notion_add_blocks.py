@@ -1,4 +1,4 @@
-import json, urllib.request
+import os, json, urllib.request
 
 url = "https://api.notion.com/v1/blocks/371cd9aa-41cc-81ed-a114-e470a21178bb/children"
 
@@ -16,7 +16,7 @@ payload = {"children": children}
 
 data = json.dumps(payload).encode()
 req = urllib.request.Request(url, data=data, headers={
-    "Authorization": "Bearer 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",
+    "Authorization": "Bearer " + os.environ.get("NOTION_TOKEN", ""),
     "Content-Type": "application/json",
     "Notion-Version": "2022-06-28"
 }, method="PATCH")
