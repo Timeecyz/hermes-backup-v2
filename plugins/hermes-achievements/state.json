@@ -30,10 +30,20 @@
       "first_tier": "Gold",
       "unlocked_at": 1781263111
     },
+    "context_dragon": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1781652846
+    },
     "dependency_hell_tourist": {
       "evidence": null,
       "first_tier": null,
       "unlocked_at": 1781263111
+    },
+    "file_archaeologist": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1781652846
     },
     "gemini_cartographer": {
       "evidence": null,
@@ -80,6 +90,11 @@
       "first_tier": "Copper",
       "unlocked_at": 1781263111
     },
+    "plugin_goblin": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1781824826
+    },
     "port_3000_taken": {
       "evidence": null,
       "first_tier": "Copper",
@@ -104,6 +119,11 @@
       "evidence": null,
       "first_tier": "Diamond",
       "unlocked_at": 1781263111
+    },
+    "skill_issue_skill_created": {
+      "evidence": null,
+      "first_tier": "Copper",
+      "unlocked_at": 1781652846
     },
     "skillsmith": {
       "evidence": null,

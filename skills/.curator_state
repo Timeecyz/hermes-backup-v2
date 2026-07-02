@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/agentuser/.hermes/logs/curator/20260626-090537",
+  "last_run_at": "2026-06-26T09:05:37.048618+00:00",
+  "last_run_duration_seconds": 1145.072612,
+  "last_run_summary": "auto: no changes; llm: ## Consolidation Pass — Summary\n\n**Clusters identified and processed:**\n\n1. **Insurance cluster** — `insurance-analyzer` (policy analysis, deep-specific), `insurance-policy-parser` (medical条款 extraction), `insurance-product-review` (测评 arti…\narchived 3 skill(s):\n  • sales-deep-learning — pruned (stale)\n  • wechat-video-script-skill — pruned (stale)\n  • xhs-content-adaptation — pruned (stale)\nfull report: hermes curator status",
+  "last_run_summary_shown_at": null,
+  "paused": false,
+  "run_count": 6
+}

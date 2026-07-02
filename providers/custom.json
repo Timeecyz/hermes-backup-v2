@@ -1,0 +1,7 @@
+{
+  "name": "custom",
+  "base_url": "http://llm.lightclaw.site/v1",
+  "api_mode": "chat_completions",
+  "context_length": "",
+  "models": []
+}

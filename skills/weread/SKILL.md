@@ -124,6 +124,18 @@ Content-Type: application/json
 | 200 + totalBookCount=0 | Key 有效但账号无笔记数据 | 换主账号 key（https://weread.qq.com/r/weread-skills 登录确认） |
 | Connection reset by peer | 网络波动或服务端断开 | 指数退避重试，等待 5s 后再试 |
 
+## ⚠️ API 响应结构注意事项（2026-06-17 验证）
+
+**`/book/bookmarklist` 的实际返回结构：**
+- 返回 key：`chapters`（标题列表，marks 全为 0） + `updated`（真正的划线内容，**不在 chapters 里**）
+- `chapters[].bookmarks` 永远是 0，划线文本在顶层的 `updated` 数组里
+- `updated` 每条记录的字段：`bookmarkId`, `bookId`, `chapterUid`, `chapterIdx`, `markText`, `range`, `type`, `colorStyle`, `createTime`
+- 要按 `chapterIdx` 分组才能还原章节归属
+
+**`/book/chapterinfo` 对某些书返回空：** 当 `bookVersion` 较低或书籍为 epub 格式时，章节信息可能为空。需要用 `/book/info` 里的 `chaptersCount` 辅助判断。
+
+**`/review/list/mine` 对某些书返回 499：** 需要带 `skill_version: "1.0.5"` 才能稳定调用。
+
 ## 回退策略：Web 搜索替代方案
 
 当 weread API 无法使用时（无有效 key / 连接失败）：

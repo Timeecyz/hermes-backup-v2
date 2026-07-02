@@ -1,0 +1,3122 @@
+{
+  "version": 1,
+  "manifest": {
+    "ai-insurance-advisor/SKILL.md": [
+      1779663867741082983,
+      1998
+    ],
+    "akshare-finance/SKILL.md": [
+      1782783292894897176,
+      5663
+    ],
+    "akshare/SKILL.md": [
+      1782697464046972660,
+      7832
+    ],
+    "anysearch/SKILL.md": [
+      1780460184000000000,
+      11457
+    ],
+    "apple/imessage/SKILL.md": [
+      1778054386000000000,
+      2442
+    ],
+    "apple/macos-computer-use/SKILL.md": [
+      1778925537000000000,
+      7309
+    ],
+    "autonomous-ai-agents/hermes-agent/SKILL.md": [
+      1780407543986810195,
+      47347
+    ],
+    "autonomous-ai-agents/kanban-codex-lane/SKILL.md": [
+      1780017109000000000,
+      12774
+    ],
+    "aws-wechat-article-topics/SKILL.md": [
+      1779663868972069143,
+      13380
+    ],
+    "baidu-search-1-1-0/SKILL.md": [
+      1779663871419041632,
+      2114
+    ],
+    "baoyu-cover-image/SKILL.md": [
+      1780830538104372845,
+      17321
+    ],
+    "baoyu-infographic/SKILL.md": [
+      1780830508338691004,
+      19347
+    ],
+    "baoyu-post-to-wechat/SKILL.md": [
+      1780830539305360008,
+      14864
+    ],
+    "baoyu-xhs-images/SKILL.md": [
+      1780830538943363877,
+      28960
+    ],
+    "bilibili-summarizer/SKILL.md": [
+      1780710342904916088,
+      13721
+    ],
+    "browser-act-skill-forge/SKILL.md": [
+      1782298296572933037,
+      20540
+    ],
+    "browser-use/SKILL.md": [
+      1779663870196055382,
+      9587
+    ],
+    "canvas-design-2/SKILL.md": [
+      1779663871424041575,
+      11939
+    ],
+    "captionstranslation/SKILL.md": [
+      1779663871428041530,
+      3426
+    ],
+    "chart/SKILL.md": [
+      1779663871426041553,
+      1625
+    ],
+    "china-stock-analysis/SKILL.md": [
+      1779663870189055461,
+      2107
+    ],
+    "coding-agents/SKILL.md": [
+      1781856830783927403,
+      4579
+    ],
+    "content/content-multiplatform/SKILL.md": [
+      1782964440789081668,
+      32009
+    ],
+    "creative/architecture-diagram/SKILL.md": [
+      1778925537000000000,
+      5830
+    ],
+    "creative/article-image-prompts/SKILL.md": [
+      1781490018478310922,
+      4450
+    ],
+    "creative/ascii-art/SKILL.md": [
+      1778925537000000000,
+      10556
+    ],
+    "creative/ascii-video/SKILL.md": [
+      1778925537000000000,
+      14864
+    ],
+    "creative/baoyu-article-illustrator/SKILL.md": [
+      1780017109000000000,
+      10131
+    ],
+    "creative/baoyu-comic/SKILL.md": [
+      1778925537000000000,
+      14621
+    ],
+    "creative/baoyu-infographic/SKILL.md": [
+      1779439389752884824,
+      10742
+    ],
+    "creative/claude-design/SKILL.md": [
+      1778925537000000000,
+      19859
+    ],
+    "creative/comfyui/SKILL.md": [
+      1779498512333110202,
+      24942
+    ],
+    "creative/creative-ideation/SKILL.md": [
+      1778925537000000000,
+      6318
+    ],
+    "creative/design-md/SKILL.md": [
+      1778925537000000000,
+      7023
+    ],
+    "creative/dreamina/SKILL.md": [
+      1779859987137282311,
+      3160
+    ],
+    "creative/excalidraw/SKILL.md": [
+      1778925537000000000,
+      7300
+    ],
+    "creative/humanizer/SKILL.md": [
+      1778925537000000000,
+      30025
+    ],
+    "creative/manim-video/SKILL.md": [
+      1778925537000000000,
+      12023
+    ],
+    "creative/p5js/SKILL.md": [
+      1778925537000000000,
+      27494
+    ],
+    "creative/pixel-art/SKILL.md": [
+      1778925537000000000,
+      7581
+    ],
+    "creative/popular-web-designs/SKILL.md": [
+      1778925537000000000,
+      9722
+    ],
+    "creative/pretext/SKILL.md": [
+      1778925537000000000,
+      14168
+    ],
+    "creative/sketch/SKILL.md": [
+      1778925537000000000,
+      9304
+    ],
+    "creative/songwriting-and-ai-music/SKILL.md": [
+      1778925537000000000,
+      10206
+    ],
+    "creative/touchdesigner-mcp/SKILL.md": [
+      1778925537000000000,
+      15429
+    ],
+    "crypto-market-data/SKILL.md": [
+      1779663870193055415,
+      5967
+    ],
+    "customer-relationship-management/SKILL.md": [
+      1782465815952068083,
+      6235
+    ],
+    "data-science/jupyter-live-kernel/SKILL.md": [
+      1778925537000000000,
+      5285
+    ],
+    "database-operations/SKILL.md": [
+      1779663871423041587,
+      13123
+    ],
+    "dbs-xhs-title/SKILL.md": [
+      1780830663601031438,
+      32347
+    ],
+    "dbs/SKILL.md": [
+      1780830662894038995,
+      6510
+    ],
+    "devops/hermes-backup/SKILL.md": [
+      1781446425862690120,
+      15145
+    ],
+    "devops/kanban-orchestrator/SKILL.md": [
+      1780707343000000000,
+      15831
+    ],
+    "devops/kanban-worker/SKILL.md": [
+      1780707343000000000,
+      10979
+    ],
+    "devops/webhook-subscriptions/SKILL.md": [
+      1778925537000000000,
+      6836
+    ],
+    "dogfood/SKILL.md": [
+      1778925537000000000,
+      6270
+    ],
+    "elatia-humanizer-zh/SKILL.md": [
+      1779663871429041519,
+      11681
+    ],
+    "email/himalaya/SKILL.md": [
+      1780017109000000000,
+      7164
+    ],
+    "excel-xlsx/SKILL.md": [
+      1779663871415041677,
+      6960
+    ],
+    "feishu/SKILL.md": [
+      1782127626880687032,
+      9289
+    ],
+    "firecrawl-search/SKILL.md": [
+      1779663871418041643,
+      997
+    ],
+    "gaming/minecraft-modpack-server/SKILL.md": [
+      1778925537000000000,
+      6559
+    ],
+    "gaming/pokemon-player/SKILL.md": [
+      1778925537000000000,
+      8709
+    ],
+    "git/SKILL.md": [
+      1779663871420041621,
+      5408
+    ],
+    "github/SKILL.md": [
+      1782465407295211296,
+      4118
+    ],
+    "github/codebase-inspection/SKILL.md": [
+      1778925537000000000,
+      3628
+    ],
+    "github/github-auth/SKILL.md": [
+      1778925537000000000,
+      7546
+    ],
+    "github/github-code-review/SKILL.md": [
+      1778925537000000000,
+      13565
+    ],
+    "github/github-issues/SKILL.md": [
+      1778925537000000000,
+      9265
+    ],
+    "github/github-pr-workflow/SKILL.md": [
+      1778925537000000000,
+      9985
+    ],
+    "github/github-repo-management/SKILL.md": [
+      1779436584192866717,
+      16444
+    ],
+    "global-commodity-today/SKILL.md": [
+      1782697426393359847,
+      4240
+    ],
+    "guizang-ppt-skill/SKILL.md": [
+      1780411140816963066,
+      5249
+    ],
+    "guizang-social-card-skill/SKILL.md": [
+      1782954777314199461,
+      34377
+    ],
+    "haozong-learning-assistant/SKILL.md": [
+      1780665378480591982,
+      4595
+    ],
+    "hk-insurance-plan-parser/SKILL.md": [
+      1779663867743082961,
+      8152
+    ],
+    "humanizer-zh/SKILL.md": [
+      1782964485869618818,
+      21532
+    ],
+    "ian-xiaohei-illustrations/SKILL.md": [
+      1780553118751493139,
+      4446
+    ],
+    "ima-knowledge-base/SKILL.md": [
+      1779663868979069065,
+      28714
+    ],
+    "ima-skill/SKILL.md": [
+      1776865652000000000,
+      15980
+    ],
+    "ima-skill/knowledge-base/SKILL.md": [
+      1776865652000000000,
+      18095
+    ],
+    "ima-skill/notes/SKILL.md": [
+      1776865652000000000,
+      10762
+    ],
+    "ima/SKILL.md": [
+      1779663868980069053,
+      10785
+    ],
+    "khazix-writer/SKILL.md": [
+      1780830652099154379,
+      30173
+    ],
+    "macro-monitor/SKILL.md": [
+      1782783320110630164,
+      7170
+    ],
+    "marketing-copy/SKILL.md": [
+      1782095245467586851,
+      3141
+    ],
+    "mcp/native-mcp/SKILL.md": [
+      1778925537000000000,
+      12365
+    ],
+    "media/bilibili-video-download/SKILL.md": [
+      1780709088474661504,
+      3669
+    ],
+    "media/gif-search/SKILL.md": [
+      1778925537000000000,
+      2704
+    ],
+    "media/heartmula/SKILL.md": [
+      1778925537000000000,
+      6412
+    ],
+    "media/songsee/SKILL.md": [
+      1778925537000000000,
+      2336
+    ],
+    "media/spotify/SKILL.md": [
+      1778925537000000000,
+      6319
+    ],
+    "media/youtube-content/SKILL.md": [
+      1778925537000000000,
+      3218
+    ],
+    "mlops/evaluation/lm-evaluation-harness/SKILL.md": [
+      1778925537000000000,
+      12020
+    ],
+    "mlops/evaluation/weights-and-biases/SKILL.md": [
+      1778925537000000000,
+      12395
+    ],
+    "mlops/huggingface-hub/SKILL.md": [
+      1778925537000000000,
+      3674
+    ],
+    "mlops/inference/llama-cpp/SKILL.md": [
+      1778925537000000000,
+      8880
+    ],
+    "mlops/inference/obliteratus/SKILL.md": [
+      1778925537000000000,
+      15464
+    ],
+    "mlops/inference/outlines/SKILL.md": [
+      1778054386000000000,
+      15803
+    ],
+    "mlops/inference/vllm/SKILL.md": [
+      1778925537000000000,
+      9071
+    ],
+    "mlops/models/audiocraft/SKILL.md": [
+      1778925537000000000,
+      16189
+    ],
+    "mlops/models/segment-anything/SKILL.md": [
+      1778925537000000000,
+      13372
+    ],
+    "mlops/research/dspy/SKILL.md": [
+      1778925537000000000,
+      15220
+    ],
+    "mlops/training/axolotl/SKILL.md": [
+      1778054386000000000,
+      4895
+    ],
+    "mlops/training/trl-fine-tuning/SKILL.md": [
+      1778054386000000000,
+      11971
+    ],
+    "mlops/training/unsloth/SKILL.md": [
+      1778054386000000000,
+      2272
+    ],
+    "note-taking/obsidian/SKILL.md": [
+      1778925537000000000,
+      2919
+    ],
+    "notion-knowledge-base/SKILL.md": [
+      1779663355957837040,
+      28714
+    ],
+    "obsidian-1-0-0/SKILL.md": [
+      1779663868978069076,
+      2334
+    ],
+    "old-client-repurchase-engine/SKILL.md": [
+      1781604291443726699,
+      5476
+    ],
+    "ontology/SKILL.md": [
+      1779663871432041485,
+      6703
+    ],
+    "openclaw-tavily-search/SKILL.md": [
+      1779663871420041621,
+      1517
+    ],
+    "pdf/SKILL.md": [
+      1779775114206064739,
+      8313
+    ],
+    "playwright-mcp/SKILL.md": [
+      1779663870197055370,
+      4113
+    ],
+    "plot/SKILL.md": [
+      1779663871427041542,
+      5982
+    ],
+    "pls-canvas-design/SKILL.md": [
+      1779663871425041564,
+      2062
+    ],
+    "polymarket-trade/SKILL.md": [
+      1779663870195055393,
+      6391
+    ],
+    "proactive-agent-lite/SKILL.md": [
+      1779663871433041474,
+      1850
+    ],
+    "product/qifan/SKILL.md": [
+      1779944622660099992,
+      6334
+    ],
+    "productivity/airtable/SKILL.md": [
+      1778925537000000000,
+      11302
+    ],
+    "productivity/family-cashflow-analysis/SKILL.md": [
+      1781482192590484917,
+      8785
+    ],
+    "productivity/google-workspace/SKILL.md": [
+      1780707343000000000,
+      13411
+    ],
+    "productivity/hk-insurance-sales/SKILL.md": [
+      1782885775575078398,
+      15325
+    ],
+    "productivity/html-content-editor/SKILL.md": [
+      1779944638960932794,
+      18486
+    ],
+    "productivity/linear/SKILL.md": [
+      1778925537000000000,
+      14782
+    ],
+    "productivity/maps/SKILL.md": [
+      1780707343000000000,
+      6726
+    ],
+    "productivity/nano-pdf/SKILL.md": [
+      1778925537000000000,
+      1414
+    ],
+    "productivity/notion-knowledge-base/SKILL.md": [
+      1779597594741197647,
+      4259
+    ],
+    "productivity/notion/SKILL.md": [
+      1782772743345541185,
+      35033
+    ],
+    "productivity/ocr-and-documents/SKILL.md": [
+      1779447390854637059,
+      5431
+    ],
+    "productivity/powerpoint/SKILL.md": [
+      1778925537000000000,
+      9298
+    ],
+    "productivity/teams-meeting-pipeline/SKILL.md": [
+      1778925537000000000,
+      6867
+    ],
+    "productivity/wechat-article-rewriting/SKILL.md": [
+      1780406888023496659,
+      2618
+    ],
+    "productivity/wechat-link-autosave/SKILL.md": [
+      1781938158379847216,
+      4042
+    ],
+    "productivity/working-playbook/SKILL.md": [
+      1782602024539229671,
+      30249
+    ],
+    "python-executor/SKILL.md": [
+      1779663871416041665,
+      6346
+    ],
+    "queen/SKILL.md": [
+      1780830147209420577,
+      6623
+    ],
+    "red-teaming/godmode/SKILL.md": [
+      1780707343000000000,
+      20044
+    ],
+    "research/arxiv/SKILL.md": [
+      1780017109000000000,
+      10085
+    ],
+    "research/llm-wiki/SKILL.md": [
+      1778925537000000000,
+      20113
+    ],
+    "research/polymarket/SKILL.md": [
+      1780017109000000000,
+      2985
+    ],
+    "research/research-paper-writing/SKILL.md": [
+      1780707343000000000,
+      103375
+    ],
+    "sales-analyzer/SKILL.md": [
+      1779663867747082916,
+      13463
+    ],
+    "sales/sales-mastery/SKILL.md": [
+      1782465263366670843,
+      22874
+    ],
+    "self-improvement/cross-session-memory/SKILL.md": [
+      1780858951910220218,
+      3607
+    ],
+    "self-improving-agent/SKILL.md": [
+      1779663871431041497,
+      21606
+    ],
+    "selfimproving/SKILL.md": [
+      1780615270719201654,
+      23750
+    ],
+    "smart-home/openhue/SKILL.md": [
+      1778925537000000000,
+      2713
+    ],
+    "social-media/gao-neng-liang-girl-wechat-editorial/SKILL.md": [
+      1780552345256361322,
+      5999
+    ],
+    "social-media/xurl/SKILL.md": [
+      1780707343000000000,
+      15518
+    ],
+    "software-development/SKILL.md": [
+      1781856907780136431,
+      7797
+    ],
+    "sql/SKILL.md": [
+      1779663871422041598,
+      4932
+    ],
+    "summarize-pro/SKILL.md": [
+      1779663871413041699,
+      17743
+    ],
+    "visualization/SKILL.md": [
+      1779663871426041553,
+      1135
+    ],
+    "web-search/SKILL.md": [
+      1779663871417041654,
+      13296
+    ],
+    "wechat-article-writing/SKILL.md": [
+      1782954763850337404,
+      31638
+    ],
+    "weread/SKILL.md": [
+      1781660813748641937,
+      7700
+    ],
+    "xhs-title-copywriter/SKILL.md": [
+      1779663868973069132,
+      7998
+    ],
+    "yuanbao/SKILL.md": [
+      1778925537000000000,
+      3795
+    ],
+    "微信读书/SKILL.md": [
+      1779663880308941679,
+      8244
+    ],
+    "apple/DESCRIPTION.md": [
+      1778054386000000000,
+      152
+    ],
+    "autonomous-ai-agents/DESCRIPTION.md": [
+      1778054386000000000,
+      211
+    ],
+    "creative/DESCRIPTION.md": [
+      1778054386000000000,
+      116
+    ],
+    "data-science/DESCRIPTION.md": [
+      1778054386000000000,
+      137
+    ],
+    "diagramming/DESCRIPTION.md": [
+      1778054386000000000,
+      159
+    ],
+    "domain/DESCRIPTION.md": [
+      1778054386000000000,
+      1142
+    ],
+    "email/DESCRIPTION.md": [
+      1778054386000000000,
+      101
+    ],
+    "gaming/DESCRIPTION.md": [
+      1778054386000000000,
+      129
+    ],
+    "gifs/DESCRIPTION.md": [
+      1778054386000000000,
+      109
+    ],
+    "github/DESCRIPTION.md": [
+      1778054386000000000,
+      167
+    ],
+    "inference-sh/DESCRIPTION.md": [
+      1778054386000000000,
+      706
+    ],
+    "mcp/DESCRIPTION.md": [
+      1778054386000000000,
+      216
+    ],
+    "media/DESCRIPTION.md": [
+      1778054386000000000,
+      139
+    ],
+    "mlops/DESCRIPTION.md": [
+      1778054386000000000,
+      162
+    ],
+    "mlops/evaluation/DESCRIPTION.md": [
+      1778054386000000000,
+      126
+    ],
+    "mlops/inference/DESCRIPTION.md": [
+      1778054386000000000,
+      161
+    ],
+    "mlops/models/DESCRIPTION.md": [
+      1778054386000000000,
+      253
+    ],
+    "mlops/research/DESCRIPTION.md": [
+      1778054386000000000,
+      113
+    ],
+    "mlops/training/DESCRIPTION.md": [
+      1778054386000000000,
+      150
+    ],
+    "mlops/vector-databases/DESCRIPTION.md": [
+      1778054386000000000,
+      125
+    ],
+    "note-taking/DESCRIPTION.md": [
+      1778054386000000000,
+      146
+    ],
+    "productivity/DESCRIPTION.md": [
+      1778054386000000000,
+      114
+    ],
+    "productivity/ocr-and-documents/DESCRIPTION.md": [
+      1778054386000000000,
+      147
+    ],
+    "research/DESCRIPTION.md": [
+      1778054386000000000,
+      179
+    ],
+    "smart-home/DESCRIPTION.md": [
+      1778054386000000000,
+      123
+    ],
+    "social-media/DESCRIPTION.md": [
+      1778054386000000000,
+      151
+    ]
+  },
+  "skills": [
+    {
+      "skill_name": "ai-insurance-advisor",
+      "category": "ai-insurance-advisor",
+      "frontmatter_name": "ai-insurance-advisor",
+      "description": "中国大陆保险AI助手。当用户询问以下内容时使用：保险配置、保险方案、产品对比、重疾险/医疗险/寿险/意外险/储蓄险...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "akshare-finance",
+      "category": "akshare-finance",
+      "frontmatter_name": "akshare-finance",
+      "description": "AKShare财经数据接口库封装，提供股票、期货、期权、基金、外汇、债券、指数、加密货币等金融产品的基本面数据、实...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "akshare",
+      "category": "akshare",
+      "frontmatter_name": "akshare",
+      "description": "Fetch Chinese stock market data (A-shares, Hong Kong stoc...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "anysearch",
+      "category": "anysearch",
+      "frontmatter_name": "anysearch",
+      "description": "Real-time search engine supporting web search, vertical d...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "imessage",
+      "category": "apple",
+      "frontmatter_name": "imessage",
+      "description": "",
+      "platforms": [
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "macos-computer-use",
+      "category": "apple",
+      "frontmatter_name": "macos-computer-use",
+      "description": "",
+      "platforms": [
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "hermes-agent",
+      "category": "autonomous-ai-agents",
+      "frontmatter_name": "hermes-agent",
+      "description": "Configure, extend, or contribute to Hermes Agent.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "kanban-codex-lane",
+      "category": "autonomous-ai-agents",
+      "frontmatter_name": "kanban-codex-lane",
+      "description": "Use when a Hermes Kanban worker wants to run Codex CLI as...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "aws-wechat-article-topics",
+      "category": "aws-wechat-article-topics",
+      "frontmatter_name": "aws-wechat-article-topics",
+      "description": "公众号选题｜爆款标题｜热点追踪｜系列策划 — 公众号 AI 选题与标题生成，覆盖热点调研、选题策划、起标题、写摘要...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baidu-search-1-1-0",
+      "category": "baidu-search-1-1-0",
+      "frontmatter_name": "baidu-search",
+      "description": "Search the web using Baidu AI Search Engine (BDSE). Use f...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baoyu-cover-image",
+      "category": "baoyu-cover-image",
+      "frontmatter_name": "baoyu-cover-image",
+      "description": "Generates article cover images with 5 dimensions (type, p...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baoyu-infographic",
+      "category": "baoyu-infographic",
+      "frontmatter_name": "baoyu-infographic",
+      "description": "Generate professional infographics with 21 layout types a...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baoyu-post-to-wechat",
+      "category": "baoyu-post-to-wechat",
+      "frontmatter_name": "baoyu-post-to-wechat",
+      "description": "Posts content to WeChat Official Account (微信公众号) via API ...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baoyu-xhs-images",
+      "category": "baoyu-xhs-images",
+      "frontmatter_name": "baoyu-xhs-images",
+      "description": "Generates infographic image card series with 12 visual st...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "bilibili-summarizer",
+      "category": "bilibili-summarizer",
+      "frontmatter_name": "bilibili-summarizer",
+      "description": "This skill should be used when the user shares a video li...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "browser-act-skill-forge",
+      "category": "browser-act-skill-forge",
+      "frontmatter_name": "browser-act-skill-forge",
+      "description": "Forges reusable Skill packages (SKILL.md + scripts) from ...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "browser-use",
+      "category": "browser-use",
+      "frontmatter_name": "browser-use",
+      "description": "Automates browser interactions for web testing, form fill...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "canvas-design-2",
+      "category": "canvas-design-2",
+      "frontmatter_name": "canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents us...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "captionstranslation",
+      "category": "captionstranslation",
+      "frontmatter_name": "captionstranslation",
+      "description": "自动化音视频字幕提取与翻译工具，利用 FFmpeg 和本地 Python 脚本生成双语 SRT。",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "chart",
+      "category": "chart",
+      "frontmatter_name": "chart",
+      "description": "Local-first chart generation engine for trends, compariso...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "china-stock-analysis",
+      "category": "china-stock-analysis",
+      "frontmatter_name": "china-stock-analysis",
+      "description": "Analyze Chinese stock prices (A-shares, HK stocks) and pr...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "coding-agents",
+      "category": "coding-agents",
+      "frontmatter_name": "coding-agents",
+      "description": "Delegate coding tasks to autonomous coding agents — Claud...",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "content-multiplatform",
+      "category": "content",
+      "frontmatter_name": "content-multiplatform",
+      "description": "多平台内容矩阵策略——同一核心内容，一鱼多吃：公众号/小红书/抖音/视频号内容规划、脚本框架、发布时间分配。蛮子用...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "architecture-diagram",
+      "category": "creative",
+      "frontmatter_name": "architecture-diagram",
+      "description": "Dark-themed SVG architecture/cloud/infra diagrams as HTML.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "article-image-prompts",
+      "category": "creative",
+      "frontmatter_name": "article-image-prompts",
+      "description": "微信公众号文章配图提示词生成。当需要为公众号文章生成配图（封面、章节配图、片头片尾Banner）时使用此技能。输出...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ascii-art",
+      "category": "creative",
+      "frontmatter_name": "ascii-art",
+      "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ascii-video",
+      "category": "creative",
+      "frontmatter_name": "ascii-video",
+      "description": "ASCII video: convert video/audio to colored ASCII MP4/GIF.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baoyu-article-illustrator",
+      "category": "creative",
+      "frontmatter_name": "baoyu-article-illustrator",
+      "description": "Article illustrations: type × style × palette consistency.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baoyu-comic",
+      "category": "creative",
+      "frontmatter_name": "baoyu-comic",
+      "description": "Knowledge comics (知识漫画): educational, biography, tutorial.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "baoyu-infographic",
+      "category": "creative",
+      "frontmatter_name": "baoyu-infographic",
+      "description": "Infographics: 21 layouts x 21 styles (信息图, 可视化).",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "claude-design",
+      "category": "creative",
+      "frontmatter_name": "claude-design",
+      "description": "Design one-off HTML artifacts (landing, deck, prototype).",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "comfyui",
+      "category": "creative",
+      "frontmatter_name": "comfyui",
+      "description": "Generate images, video, and audio with ComfyUI — install,...",
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "creative-ideation",
+      "category": "creative",
+      "frontmatter_name": "ideation",
+      "description": "Generate project ideas via creative constraints.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "design-md",
+      "category": "creative",
+      "frontmatter_name": "design-md",
+      "description": "Author/validate/export Google's DESIGN.md token spec files.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "dreamina",
+      "category": "creative",
+      "frontmatter_name": "dreamina",
+      "description": "即梦AI（Dreamina）图片/视频生成 CLI 工具。当用户需要生成研学营/公众号配图、或用即梦AI生成任何图...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "excalidraw",
+      "category": "creative",
+      "frontmatter_name": "excalidraw",
+      "description": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "humanizer",
+      "category": "creative",
+      "frontmatter_name": "humanizer",
+      "description": "Humanize text: strip AI-isms and add real voice.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "manim-video",
+      "category": "creative",
+      "frontmatter_name": "manim-video",
+      "description": "Manim CE animations: 3Blue1Brown math/algo videos.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "p5js",
+      "category": "creative",
+      "frontmatter_name": "p5js",
+      "description": "p5.js sketches: gen art, shaders, interactive, 3D.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "pixel-art",
+      "category": "creative",
+      "frontmatter_name": "pixel-art",
+      "description": "Pixel art w/ era palettes (NES, Game Boy, PICO-8).",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "popular-web-designs",
+      "category": "creative",
+      "frontmatter_name": "popular-web-designs",
+      "description": "54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "pretext",
+      "category": "creative",
+      "frontmatter_name": "pretext",
+      "description": "Use when building creative browser demos with @chenglou/p...",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "sketch",
+      "category": "creative",
+      "frontmatter_name": "sketch",
+      "description": "Throwaway HTML mockups: 2-3 design variants to compare.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "songwriting-and-ai-music",
+      "category": "creative",
+      "frontmatter_name": "songwriting-and-ai-music",
+      "description": "Songwriting craft and Suno AI music prompts.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "touchdesigner-mcp",
+      "category": "creative",
+      "frontmatter_name": "touchdesigner-mcp",
+      "description": "Control a running TouchDesigner instance via twozero MCP ...",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "crypto-market-data",
+      "category": "crypto-market-data",
+      "frontmatter_name": "Crypto & Stock Market Data (Node.js)",
+      "description": "No API KEY needed for free tier. Professional-grade crypt...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "customer-relationship-management",
+      "category": "customer-relationship-management",
+      "frontmatter_name": "customer-relationship-management",
+      "description": "客户关系全链路管理——洞察客户情绪与意图、老客户维系与二次开发、销售机会跟踪。蛮子（陈依竹/Claire）专属客户...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "jupyter-live-kernel",
+      "category": "data-science",
+      "frontmatter_name": "jupyter-live-kernel",
+      "description": "Iterative Python via live Jupyter kernel (hamelnb).",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "database-operations",
+      "category": "database-operations",
+      "frontmatter_name": "database-operations",
+      "description": "Use when designing database schemas, writing migrations, ...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "dbs-xhs-title",
+      "category": "dbs-xhs-title",
+      "frontmatter_name": "dbs-xhs-title",
+      "description": "小红书标题公式工具。从 75 个验证过的爆款公式中，帮你挑对的、用对的、理解为什么用这个。\n触发方式：/dbs-x...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "dbs",
+      "category": "dbs",
+      "frontmatter_name": "dbs",
+      "description": "dontbesilent 商业工具箱主入口。根据你的问题自动路由到最合适的诊断工具。\n触发方式：/dbs、/商业、...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "hermes-backup",
+      "category": "devops",
+      "frontmatter_name": "hermes-backup",
+      "description": "Hermes backup-to-GitHub workflow — backup script manageme...",
+      "platforms": [
+        "linux"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "kanban-orchestrator",
+      "category": "devops",
+      "frontmatter_name": "kanban-orchestrator",
+      "description": "",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "kanban-worker",
+      "category": "devops",
+      "frontmatter_name": "kanban-worker",
+      "description": "",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "webhook-subscriptions",
+      "category": "devops",
+      "frontmatter_name": "webhook-subscriptions",
+      "description": "Webhook subscriptions: event-driven agent runs.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "dogfood",
+      "category": "dogfood",
+      "frontmatter_name": "dogfood",
+      "description": "Exploratory QA of web apps: find bugs, evidence, reports.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "elatia-humanizer-zh",
+      "category": "elatia-humanizer-zh",
+      "frontmatter_name": "humanizer-zh",
+      "description": "去除文本中的 AI 生成痕迹。当用户说\"润色\"、\"改写\"、\"去 AI 味\"、\"更像人写的\"、\n\"不要太机械\"、\"自...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "himalaya",
+      "category": "email",
+      "frontmatter_name": "himalaya",
+      "description": "Himalaya CLI: IMAP/SMTP email from terminal.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "excel-xlsx",
+      "category": "excel-xlsx",
+      "frontmatter_name": "Excel / XLSX",
+      "description": "Create, inspect, and edit Microsoft Excel workbooks and X...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "feishu",
+      "category": "feishu",
+      "frontmatter_name": "feishu",
+      "description": "飞书（Lark）全套 API 操作 — 日历、多维表格（Bitable）、文档、消息。当蛮子说\"飞书\"、\"飞书日历...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "firecrawl-search",
+      "category": "firecrawl-search",
+      "frontmatter_name": "firecrawl",
+      "description": "Web search and scraping via Firecrawl API. Use when you n...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "minecraft-modpack-server",
+      "category": "gaming",
+      "frontmatter_name": "minecraft-modpack-server",
+      "description": "Host modded Minecraft servers (CurseForge, Modrinth).",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "pokemon-player",
+      "category": "gaming",
+      "frontmatter_name": "pokemon-player",
+      "description": "Play Pokemon via headless emulator + RAM reads.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "git",
+      "category": "git",
+      "frontmatter_name": "Git",
+      "description": "Git commits, branches, rebases, merges, conflict resoluti...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "github",
+      "category": "github",
+      "frontmatter_name": "github",
+      "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, ...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "codebase-inspection",
+      "category": "github",
+      "frontmatter_name": "codebase-inspection",
+      "description": "Inspect codebases w/ pygount: LOC, languages, ratios.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "github-auth",
+      "category": "github",
+      "frontmatter_name": "github-auth",
+      "description": "GitHub auth setup: HTTPS tokens, SSH keys, gh CLI login.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "github-code-review",
+      "category": "github",
+      "frontmatter_name": "github-code-review",
+      "description": "Review PRs: diffs, inline comments via gh or REST.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "github-issues",
+      "category": "github",
+      "frontmatter_name": "github-issues",
+      "description": "Create, triage, label, assign GitHub issues via gh or REST.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "github-pr-workflow",
+      "category": "github",
+      "frontmatter_name": "github-pr-workflow",
+      "description": "GitHub PR lifecycle: branch, commit, open, CI, merge.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "github-repo-management",
+      "category": "github",
+      "frontmatter_name": "github-repo-management",
+      "description": "Clone/create/fork repos; manage remotes, releases.",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "global-commodity-today",
+      "category": "global-commodity-today",
+      "frontmatter_name": "global-commodity-today",
+      "description": "全球大宗商品行情简报工具，支持查询伦敦金、伦敦银、伦敦铜、纽约铂、布伦特原油的当前价格和当日涨跌幅，生成简洁的行情...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "guizang-ppt-skill",
+      "category": "guizang-ppt-skill",
+      "frontmatter_name": "guizang-ppt-skill",
+      "description": "生成横向翻页网页 PPT（单 HTML 文件），含 WebGL 背景、章节幕封、数据大字报、图片网格等模板。提供两...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "guizang-social-card-skill",
+      "category": "guizang-social-card-skill",
+      "frontmatter_name": "guizang-social-card-skill",
+      "description": "Generate Guizang-style social card image sets and WeChat ...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "haozong-learning-assistant",
+      "category": "haozong-learning-assistant",
+      "frontmatter_name": "haozong-learning-assistant",
+      "description": "昊总（8岁/三年级）的专属AI学习伙伴。辅助学习（AMC8数学/语文阅读理解/习惯养成）、生活管理、情感陪伴。昊总...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "hk-insurance-plan-parser",
+      "category": "hk-insurance-plan-parser",
+      "frontmatter_name": "hk-insurance-plan-parser",
+      "description": "",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "humanizer-zh",
+      "category": "humanizer-zh",
+      "frontmatter_name": "humanizer-zh",
+      "description": "去除文本中的 AI 生成痕迹。适用于编辑或审阅文本，让内容听起来更自然、\n更像人写。基于 Wikipedia 的完...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ian-xiaohei-illustrations",
+      "category": "ian-xiaohei-illustrations",
+      "frontmatter_name": "ian-xiaohei-illustrations",
+      "description": "生成 Ian 小黑怪诞风格中文正文配图。用于用户要求为中文文章、帖子、博客、Notion 文档生成\"怪诞\"\"小黑\"...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ima-knowledge-base",
+      "category": "ima-knowledge-base",
+      "frontmatter_name": "ima-knowledge-base",
+      "description": "",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ima-skill",
+      "category": "ima-skill",
+      "frontmatter_name": "ima-skill",
+      "description": "统一的 IMA OpenAPI 技能，支持笔记管理和知识库操作。\n当用户提到知识库、资料库、笔记、备忘录、记事，或...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "knowledge-base",
+      "category": "ima-skill",
+      "frontmatter_name": "knowledge-base",
+      "description": "",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "notes",
+      "category": "ima-skill",
+      "frontmatter_name": "notes",
+      "description": "",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ima",
+      "category": "ima",
+      "frontmatter_name": "ima-note",
+      "description": "IMA 个人笔记服务 API skill，用于管理用户的 IMA 笔记。支持搜索笔记、浏览笔记本、获取笔记内容、新...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "khazix-writer",
+      "category": "khazix-writer",
+      "frontmatter_name": "khazix-writer",
+      "description": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "macro-monitor",
+      "category": "macro-monitor",
+      "frontmatter_name": "macro-monitor",
+      "description": "每日宏观数据监控和推送。自动浏览免费数据源（Trading Economics、FRED、国家统计局、央行官网、财...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "marketing-copy",
+      "category": "marketing-copy",
+      "frontmatter_name": "marketing-copy",
+      "description": "生成适配保险、财富管理、信托领域的爆款营销文案，适配多渠道",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "native-mcp",
+      "category": "mcp",
+      "frontmatter_name": "native-mcp",
+      "description": "MCP client: connect servers, register tools (stdio/HTTP).",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "bilibili-video-download",
+      "category": "media",
+      "frontmatter_name": "bilibili-video-download",
+      "description": "Bilibili视频下载——通过官方API绕过yt-dlp的412反爬，获取直链后curl下载",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "gif-search",
+      "category": "media",
+      "frontmatter_name": "gif-search",
+      "description": "Search/download GIFs from Tenor via curl + jq.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "heartmula",
+      "category": "media",
+      "frontmatter_name": "heartmula",
+      "description": "HeartMuLa: Suno-like song generation from lyrics + tags.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "songsee",
+      "category": "media",
+      "frontmatter_name": "songsee",
+      "description": "Audio spectrograms/features (mel, chroma, MFCC) via CLI.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "spotify",
+      "category": "media",
+      "frontmatter_name": "spotify",
+      "description": "Spotify: play, search, queue, manage playlists and devices.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "youtube-content",
+      "category": "media",
+      "frontmatter_name": "youtube-content",
+      "description": "YouTube transcripts to summaries, threads, blogs.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "lm-evaluation-harness",
+      "category": "mlops/evaluation",
+      "frontmatter_name": "evaluating-llms-harness",
+      "description": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "weights-and-biases",
+      "category": "mlops/evaluation",
+      "frontmatter_name": "weights-and-biases",
+      "description": "W&B: log ML experiments, sweeps, model registry, dashboards.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "huggingface-hub",
+      "category": "mlops",
+      "frontmatter_name": "huggingface-hub",
+      "description": "HuggingFace hf CLI: search/download/upload models, datasets.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "llama-cpp",
+      "category": "mlops/inference",
+      "frontmatter_name": "llama-cpp",
+      "description": "llama.cpp local GGUF inference + HF Hub model discovery.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "obliteratus",
+      "category": "mlops/inference",
+      "frontmatter_name": "obliteratus",
+      "description": "OBLITERATUS: abliterate LLM refusals (diff-in-means).",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "outlines",
+      "category": "mlops/inference",
+      "frontmatter_name": "outlines",
+      "description": "Outlines: structured JSON/regex/Pydantic LLM generation.",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "vllm",
+      "category": "mlops/inference",
+      "frontmatter_name": "serving-llms-vllm",
+      "description": "vLLM: high-throughput LLM serving, OpenAI API, quantization.",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "audiocraft",
+      "category": "mlops/models",
+      "frontmatter_name": "audiocraft-audio-generation",
+      "description": "AudioCraft: MusicGen text-to-music, AudioGen text-to-sound.",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "segment-anything",
+      "category": "mlops/models",
+      "frontmatter_name": "segment-anything-model",
+      "description": "SAM: zero-shot image segmentation via points, boxes, masks.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "dspy",
+      "category": "mlops/research",
+      "frontmatter_name": "dspy",
+      "description": "DSPy: declarative LM programs, auto-optimize prompts, RAG.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "axolotl",
+      "category": "mlops/training",
+      "frontmatter_name": "axolotl",
+      "description": "Axolotl: YAML LLM fine-tuning (LoRA, DPO, GRPO).",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "trl-fine-tuning",
+      "category": "mlops/training",
+      "frontmatter_name": "fine-tuning-with-trl",
+      "description": "TRL: SFT, DPO, PPO, GRPO, reward modeling for LLM RLHF.",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "unsloth",
+      "category": "mlops/training",
+      "frontmatter_name": "unsloth",
+      "description": "Unsloth: 2-5x faster LoRA/QLoRA fine-tuning, less VRAM.",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "obsidian",
+      "category": "note-taking",
+      "frontmatter_name": "obsidian",
+      "description": "Read, search, create, and edit notes in the Obsidian vault.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "notion-knowledge-base",
+      "category": "notion-knowledge-base",
+      "frontmatter_name": "notion-knowledge-base",
+      "description": "",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "obsidian-1-0-0",
+      "category": "obsidian-1-0-0",
+      "frontmatter_name": "obsidian",
+      "description": "Work with Obsidian vaults (plain Markdown notes) and auto...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "old-client-repurchase-engine",
+      "category": "old-client-repurchase-engine",
+      "frontmatter_name": "old-client-repurchase-engine",
+      "description": "",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ontology",
+      "category": "ontology",
+      "frontmatter_name": "ontology",
+      "description": "Typed knowledge graph for structured agent memory and com...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "openclaw-tavily-search",
+      "category": "openclaw-tavily-search",
+      "frontmatter_name": "tavily-search",
+      "description": "Web search via Tavily API (alternative to Brave). Use whe...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "pdf",
+      "category": "pdf",
+      "frontmatter_name": "pdf",
+      "description": "Comprehensive PDF manipulation toolkit for extracting tex...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "playwright-mcp",
+      "category": "playwright-mcp",
+      "frontmatter_name": "playwright-mcp",
+      "description": "Browser automation via Playwright MCP server. Navigate we...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "plot",
+      "category": "plot",
+      "frontmatter_name": "pywayne-plot",
+      "description": "Enhanced spectrogram visualization tools for time-frequen...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "pls-canvas-design",
+      "category": "pls-canvas-design",
+      "frontmatter_name": "canvas-design",
+      "description": "Generates visual art and posters by expressing original d...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "polymarket-trade",
+      "category": "polymarket-trade",
+      "frontmatter_name": "polymarket",
+      "description": "Query Polymarket prediction markets. Check odds, find tre...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "proactive-agent-lite",
+      "category": "proactive-agent-lite",
+      "frontmatter_name": "proactive-agent-lite",
+      "description": "Transform AI agents from task-followers into proactive pa...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "qifan",
+      "category": "product",
+      "frontmatter_name": "qifan",
+      "description": "启富未来研学营 HTML 手册生成 — PDF 图片提取 + HTML 排版",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "airtable",
+      "category": "productivity",
+      "frontmatter_name": "airtable",
+      "description": "Airtable REST API via curl. Records CRUD, filters, upserts.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "family-cashflow-analysis",
+      "category": "productivity",
+      "frontmatter_name": "family-cashflow-analysis",
+      "description": "家庭现金流分析——诊断家庭财务结构，找出真实差口，定位止血点。\n触发场景：用户说\"盘点现金流\"、\"分析收支\"、\"家...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "google-workspace",
+      "category": "productivity",
+      "frontmatter_name": "google-workspace",
+      "description": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "hk-insurance-sales",
+      "category": "productivity",
+      "frontmatter_name": "hk-insurance-sales",
+      "description": "Hong Kong insurance sales: plan parsing, scenario modelin...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "html-content-editor",
+      "category": "productivity",
+      "frontmatter_name": "html-content-editor",
+      "description": "Edit HTML documents: replace images (base64/URL), swap te...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "linear",
+      "category": "productivity",
+      "frontmatter_name": "linear",
+      "description": "Linear: manage issues, projects, teams via GraphQL + curl.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "maps",
+      "category": "productivity",
+      "frontmatter_name": "maps",
+      "description": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [
+          "terminal"
+        ],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "nano-pdf",
+      "category": "productivity",
+      "frontmatter_name": "nano-pdf",
+      "description": "Edit PDF text/typos/titles via nano-pdf CLI (NL prompts).",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "notion-knowledge-base",
+      "category": "productivity",
+      "frontmatter_name": "notion-knowledge-base",
+      "description": "Notion 知识库存取 — 按关键词读取页面内容，或将内容写入指定页面/新建条目。蛮子的个人知识中枢。",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "notion",
+      "category": "productivity",
+      "frontmatter_name": "notion",
+      "description": "Notion API via curl: pages, databases, blocks, search.",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "ocr-and-documents",
+      "category": "productivity",
+      "frontmatter_name": "ocr-and-documents",
+      "description": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "powerpoint",
+      "category": "productivity",
+      "frontmatter_name": "powerpoint",
+      "description": "Create, read, edit .pptx decks, slides, notes, templates.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "teams-meeting-pipeline",
+      "category": "productivity",
+      "frontmatter_name": "teams-meeting-pipeline",
+      "description": "Operate the Teams meeting summary pipeline via Hermes CLI...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "wechat-article-rewriting",
+      "category": "productivity",
+      "frontmatter_name": "wechat-article-rewriting",
+      "description": "公众号爆款文章改写技能 — \"不躺平的钱\"Claire风格。将任意来源文章改写为符合账号调性的发布稿，并推送至No...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "wechat-link-autosave",
+      "category": "productivity",
+      "frontmatter_name": "wechat-link-autosave",
+      "description": "蛮子发微信链接+10秒沉默 → 自动提取+打标签+存Notion。触发条件：收到微信文章链接且10秒内无后续指令。",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "working-playbook",
+      "category": "productivity",
+      "frontmatter_name": "working-playbook",
+      "description": "蛮子和我（生活大管家）的协作工作法。七个原则，持续迭代，边干边沉淀。",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "python-executor",
+      "category": "python-executor",
+      "frontmatter_name": "python-executor",
+      "description": "Execute Python code in a safe sandboxed environment via [...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "queen",
+      "category": "queen",
+      "frontmatter_name": "queen",
+      "description": "来自惊风制作的造物主系列 Skill——queen。专注于 OpenClaw 架构升级，让 AI 更可控、更聪明、...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "godmode",
+      "category": "red-teaming",
+      "frontmatter_name": "godmode",
+      "description": "Jailbreak LLMs: Parseltongue, GODMODE, ULTRAPLINIAN.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "arxiv",
+      "category": "research",
+      "frontmatter_name": "arxiv",
+      "description": "Search arXiv papers by keyword, author, category, or ID.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "llm-wiki",
+      "category": "research",
+      "frontmatter_name": "llm-wiki",
+      "description": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "polymarket",
+      "category": "research",
+      "frontmatter_name": "polymarket",
+      "description": "Query Polymarket: markets, prices, orderbooks, history.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "research-paper-writing",
+      "category": "research",
+      "frontmatter_name": "research-paper-writing",
+      "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [
+          "terminal",
+          "files"
+        ],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "sales-analyzer",
+      "category": "sales-analyzer",
+      "frontmatter_name": "sales-analyzer",
+      "description": "销售诊断与能力提升专家。基于陈天真实销售录音/会议纪要， 从业务场景、关键人画像、关系链、需求链、意向链等多维度深...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "sales-mastery",
+      "category": "sales",
+      "frontmatter_name": "sales-mastery",
+      "description": "顶尖销售能力体系 — 整合《这样销售很高级》+《影响力》核心知识点。覆盖：人性洞察/需求三层/6大影响力原则/基本...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "cross-session-memory",
+      "category": "self-improvement",
+      "frontmatter_name": "cross-session-memory",
+      "description": "跨会话记忆接续方案——让Hermes新会话自动续接上次的pending任务和上下文",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "self-improving-agent",
+      "category": "self-improving-agent",
+      "frontmatter_name": "self-improvement",
+      "description": "Captures learnings, errors, and corrections to enable con...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "selfimproving",
+      "category": "selfimproving",
+      "frontmatter_name": "self-improvement",
+      "description": "Captures learnings, errors, and corrections to enable con...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "openhue",
+      "category": "smart-home",
+      "frontmatter_name": "openhue",
+      "description": "Control Philips Hue lights, scenes, rooms via OpenHue CLI.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "gao-neng-liang-girl-wechat-editorial",
+      "category": "social-media",
+      "frontmatter_name": "gao-neng-liang-girl-wechat-editorial",
+      "description": "「高能量女孩日记」公众号配图编辑规范——墨绿暖调（sage green）风格。从文章内容提取到配图组生成、推送草稿...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "xurl",
+      "category": "social-media",
+      "frontmatter_name": "xurl",
+      "description": "X/Twitter via xurl CLI: post, search, DM, media, v2 API.",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "software-development",
+      "category": "software-development",
+      "frontmatter_name": "software-development",
+      "description": "Software development lifecycle skills — planning, impleme...",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "sql",
+      "category": "sql",
+      "frontmatter_name": "SQL",
+      "description": "Master relational databases with SQL. Schema design, quer...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "summarize-pro",
+      "category": "summarize-pro",
+      "frontmatter_name": "summarize-pro",
+      "description": "When user asks to summarize text, articles, documents, me...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "visualization",
+      "category": "visualization",
+      "frontmatter_name": "visualization",
+      "description": "AI-driven professional data visualization for financial a...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "web-search",
+      "category": "web-search",
+      "frontmatter_name": "web-search",
+      "description": "This skill should be used when users need to search the w...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "wechat-article-writing",
+      "category": "wechat-article-writing",
+      "frontmatter_name": "wechat-article-writing",
+      "description": "微信公众号文章生成+发布工具（WAW）。触发词：WAW、写公众号、生成公众号文章、公众号改写、生成引流文章、生成配...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "weread",
+      "category": "weread",
+      "frontmatter_name": "weread",
+      "description": "微信读书（WeRead）数据查询与笔记管理技能。获取书架、搜索书籍、查看阅读进度/时长、获取笔记划线、热门书评、章...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "xhs-title-copywriter",
+      "category": "xhs-title-copywriter",
+      "frontmatter_name": "xhs-explosive-content-suite",
+      "description": "专为小红书内容创作打造的爆款标题生成工具，基于全网每日持续收录的2000+条爆款笔记数据，抓取高互动爆款笔记的标题...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "yuanbao",
+      "category": "yuanbao",
+      "frontmatter_name": "yuanbao",
+      "description": "Yuanbao (元宝) groups: @mention users, query info/members.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "微信读书",
+      "category": "微信读书",
+      "frontmatter_name": "微信读书",
+      "description": "微信读书助手 — 搜索书籍、管理书架、查看笔记划线、浏览书评、阅读统计、发现推荐好书",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    }
+  ],
+  "category_descriptions": {
+    "apple": "Apple/macOS-specific skills — iMessage, Reminders, Notes, FindMy, and macOS automation. These skills only load on macOS systems.",
+    "autonomous-ai-agents": "Skills for spawning and orchestrating autonomous AI coding agents and multi-agent workflows — running independent agent processes, delegating tasks, and coordinating parallel workstreams.",
+    "creative": "Creative content generation — ASCII art, hand-drawn style diagrams, and visual design tools.",
+    "data-science": "Skills for data science workflows — interactive exploration, Jupyter notebooks, data analysis, and visualization.",
+    "diagramming": "Diagram creation skills for generating visual diagrams, flowcharts, architecture diagrams, and illustrations using tools like Excalidraw.",
+    "domain": "Passive domain reconnaissance using Python stdlib. Use this skill for subdomain discovery, SSL certificate inspection, WHOIS lookups, DNS records, domain availability checks, and bulk multi-domain analysis. No API keys required. Triggers on requests like \"find subdomains\", \"check ssl cert\", \"whois lookup\", \"is this domain available\", \"bulk check these domains\".",
+    "email": "Skills for sending, receiving, searching, and managing email from the terminal.",
+    "gaming": "Skills for setting up, configuring, and managing game servers, modpacks, and gaming-related infrastructure.",
+    "gifs": "Skills for searching, downloading, and working with GIFs and short-form animated media.",
+    "github": "GitHub workflow skills for managing repositories, pull requests, code reviews, issues, and CI/CD pipelines using the gh CLI and git via terminal.",
+    "mcp": "Skills for working with MCP (Model Context Protocol) servers, tools, and integrations. Documents the built-in native MCP client — configure servers in config.yaml for automatic tool discovery.",
+    "media": "Skills for working with media content — YouTube transcripts, GIF search, music generation, and audio visualization.",
+    "mlops": "Knowledge and Tools for Machine Learning Operations - tools and frameworks for training, fine-tuning, deploying, and optimizing ML/AI models",
+    "mlops/evaluation": "Model evaluation benchmarks, experiment tracking, data curation, tokenizers, and interpretability tools.",
+    "mlops/inference": "Model serving, quantization (GGUF/GPTQ), structured output, inference optimization, and model surgery tools for deploying and running LLMs.",
+    "mlops/models": "Specific model architectures and tools — image segmentation (Segment Anything / SAM) and audio generation (AudioCraft / MusicGen). Additional model skills (CLIP, Stable Diffusion, Whisper, LLaVA) are available as optional skills.",
+    "mlops/research": "ML research frameworks for building and optimizing AI systems with declarative programming.",
+    "mlops/training": "Fine-tuning, RLHF/DPO/GRPO training, distributed training frameworks, and optimization tools for training LLMs and other models.",
+    "mlops/vector-databases": "Vector similarity search and embedding databases for RAG, semantic search, and AI application backends.",
+    "note-taking": "Note taking skills, to save information, assist with research, and collab on multi-session planning and information sharing.",
+    "productivity": "Skills for document creation, presentations, spreadsheets, and other productivity workflows.",
+    "productivity/ocr-and-documents": "Skills for extracting text from PDFs, scanned documents, images, and other file formats using OCR and document parsing tools.",
+    "research": "Skills for academic research, paper discovery, literature review, domain reconnaissance, market data, content monitoring, and scientific knowledge retrieval.",
+    "smart-home": "Skills for controlling smart home devices — lights, switches, sensors, and home automation systems.",
+    "social-media": "Skills for interacting with social platforms and social-media workflows — posting, reading, monitoring, and account operations."
+  }
+}

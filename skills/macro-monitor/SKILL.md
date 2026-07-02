@@ -25,7 +25,28 @@ read path=/home/hmzo/.openclaw/workspace/skills/macro-monitor/references/indicat
 
 ### 3. 采集数据
 
-按优先级访问以下数据源，收集过去24小时发布的宏观数据和政策信息：
+> 💡 **优先使用 AKShare**（terminal + hermes-agent venv python）获取市场数据，成功率高且无需浏览器。浏览器工具仅用于补充新闻/资讯类数据。
+>
+> ⚠️ **重要**: execute_code sandbox 使用的 Python 可能没有 akshare。请用 terminal 调用 `/home/agentuser/.hermes/hermes-agent/venv/bin/python3` 执行。
+>
+> **AKShare 函数速查**（已验证可用，注意部分函数有已知缺陷，见下方⚠️）:
+> - 美元指数 DXY：`ak.index_global_hist_em(symbol="美元指数")` → `latest['最新价']`，昨收用 `iloc[-2]`
+> - 恒生指数：`ak.index_global_hist_em(symbol="恒生指数")` → 同上
+> - A股指数实时：`ak.stock_zh_index_spot_em()` → 名称精确匹配 `["上证指数","深证成指","沪深300","科创50"]`
+> - 黄金SGE基准：`ak.spot_golden_benchmark_sge()` → 取 `晚盘价`，换算 USD/oz：`sge_cny * 31.1035 / usd_cny_rate`
+> - HIBOR：`ak.macro_china_hk_market_info()` → 取 `1M-定价` 列（⚠️ 纯数字无%，东方财富数据约 ~4 天延迟）
+> - USD/CNY：`ak.forex_spot_em()` → 代码 `USDCNYC`（⚠️ 注意：返回行数不固定，可能只有1行，iloc[-2] 取前收价会报错）
+>
+> ⚠️ **已知不稳定/错误的函数**（避免使用）：
+> - `ak.stock_hk_index_daily_em()` — 常报 ConnectionAborted，改用 `index_global_hist_em(symbol="恒生指数")`
+> - `ak.stock_zh_index_daily(symbol="sz399300")` — 代码可能不对，用 `stock_zh_index_spot_em()` 按名称过滤
+> - `ak.forex_spot_em()['USDCNYC']` 的前收价 — 行数不足时改用 Binance/Yahoo Finance 补充
+>
+> **Python 执行方式**：`execute_code` 内置 hermes_tools（web_search, terminal 等），直接 `import akshare as ak` 可用，无需手动指定 python 路径。若 execute_code 报 ConnectionAborted，同一函数等 1-2 秒重试通常成功。
+
+#### 浏览器补充数据源
+
+如 AKShare 某接口不稳定，用浏览器访问：
 
 **国际数据：**
 - Trading Economics (https://tradingeconomics.com/calendar) - 查看经济日历

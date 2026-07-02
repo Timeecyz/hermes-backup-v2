@@ -17,95 +17,77 @@ description: 全球大宗商品行情简报工具，支持查询伦敦金、伦�
 - 了解当日贵金属和原油市场概况
 
 ## Prerequisites
+## ⚠️ CRITICAL: Python Environment
+- **akshare 必须安装在 hermes-agent venv 中**，不能用系统 Python
+- terminal 调用时用: `/home/agentuser/.hermes/hermes-agent/venv/bin/python3`
+- execute_code sandbox 可能没有 akshare，先用 terminal 测试
 
-### Python环境要求
-```bash
-pip install akshare pandas
-```
+## Installation
 
-### 依赖检查
-在执行前，先检查akshare是否已安装：
 ```bash
-python -c "import akshare; print(akshare.__version__)"
+/home/agentuser/.hermes/hermes-agent/venv/bin/pip install akshare --quiet --break-system-packages
 ```
-
-如果未安装，提示用户安装：
-```bash
-pip install akshare pandas
-```
+> ⚠️ 直接 `pip install` 会因 PEP 668 失败
 
 ## Supported Commodities
 
-| 品种 | 代码 | 单位 | 说明 |
-|------|------|------|------|
-| 伦敦金 | XAU | 美元/盎司 | London Gold Spot |
-| 伦敦银 | XAG | 美元/盎司 | London Silver Spot |
-| 伦敦铜 | CAD | 美元/吨 | LME Copper |
-| 纽约铂 | PLT | 美元/盎司 | NYMEX Platinum |
-| 布伦特原油 | OIL | 美元/桶 | Brent Crude Oil |
+## Supported Commodities
 
----
+| 品种 | AKShare接口 | 单位 | 说明 |
+|------|-------------|------|------|
+| 黄金(SGE) | `ak.spot_golden_benchmark_sge()` | 元/克 | 上海金基准价；最新数据可能滞后1-3天 |
+| 白银(SGE) | `spot_silver_benchmark_sge()` ⚠️ | 元/克 | 需验证函数名，可能已更名 |
+| 布伦特原油 | ❌ 无直接接口 | — | 建议跳过或用浏览器访问 BOC/Macrotrends |
+| 伦敦金/银 | ❌ 无直接接口 | — | 参考 SGE 数据 |
+
+### ⚠️ 已知失效函数（不要用）
+- `forex_spot_em()` — 已失效
+- `spot_silver_benchmark_sge()` — 可能不存在，调用前验证
+- `energy_oil_hist(symbol="布伦特原油")` — 签名已变
+
+### 黄金换算公式
+
+```python
+import akshare as ak
+
+df = ak.spot_golden_benchmark_sge()
+sge_cny = df.iloc[-1]['晚盘价']   # 元/克，如 870.36（最新2026-06-24）
+
+# USD/CNY 暂无可靠实时接口，建议标注"请查询 xe.com"
+# 旧参考汇率: 约7.25-7.30 区间
+```
 
 ## Workflow 1: Quick Briefing (快速行情简报)
 
-用户请求查看大宗商品行情或简报时使用。这是最常用的工作流程。
+### Step 1: Fetch Data
 
-### Step 1: Fetch Commodity Data
+```python
+import akshare as ak
 
-运行数据获取脚本，获取所有品种的实时价格和涨跌幅（默认输出文本简报）：
+# 黄金 (SGE上海金基准)
+df_gold = ak.spot_golden_benchmark_sge()
+gold_price = df_gold.iloc[-1]['晚盘价']  # 元/克（最新日期需核验）
+gold_date = df_gold.iloc[-1]['交易时间']
 
-```bash
-python scripts/precious_metals_oil_fetcher.py --mode briefing
+# USD/CNY — 暂无可用实时接口，标注请用户查询
+# 建议: 登录 xe.com 或中国银行官网查实时汇率
 ```
-
-**参数说明：**
-- `--mode`: 运行模式，`briefing` 为简报模式（获取所有品种）
 
 ### Step 2: Present Briefing Report
 
-脚本默认直接输出结构化的文本简报（Markdown格式），可直接呈现给用户。
+输出格式示例：
 
-**简报格式示例：**
-
-#### 📊 大宗商品行情简报
-
-> 数据时间：2025-01-25 15:30:00
-
-| 品种 | 最新价 | 涨跌幅 | 涨跌额 | 今开 | 最高 | 最低 |
-|------|--------|--------|--------|------|------|------|
-| 🟡 伦敦金 | 2,758.30 | +0.85% | +23.20 | 2,735.10 | 2,762.50 | 2,730.00 |
-| ⚪ 伦敦银 | 31.25 | +1.20% | +0.37 | 30.88 | 31.40 | 30.75 |
-| 🟤 伦敦铜 | 9,325.00 | -0.45% | -42.00 | 9,367.00 | 9,380.00 | 9,300.00 |
-| 🔘 纽约铂 | 965.50 | +0.30% | +2.90 | 962.60 | 968.00 | 960.00 |
-| 🛢️ 布伦特原油 | 78.65 | -1.10% | -0.87 | 79.52 | 79.80 | 78.20 |
-
-**市场摘要：**
-- 贵金属板块整体偏强，伦敦金续创新高
-- 原油受需求担忧影响小幅回落
-- 伦敦铜受宏观情绪影响微跌
-
----
-
-## Workflow 2: Single Commodity Query (单品种查询)
-
-用户只关注某一个品种时使用。
-
-### Step 1: Fetch Single Commodity
-
-```bash
-python scripts/precious_metals_oil_fetcher.py --mode single --commodity gold
 ```
+📊 大宗商品行情简报 [日期]
 
-**`--commodity` 可选值：**
-- `gold` - 伦敦金
-- `silver` - 伦敦银
-- `copper` - 伦敦铜
-- `platinum` - 纽约铂
-- `oil` - 布伦特原油
+| 品种 | 最新价 | 涨跌幅 |
+|------|--------|--------|
+| 🟡 黄金(SGE) | 915.68 元/克 | — |
+| ⚪ 白银(SGE) | — 元/克 | — |
+| 🛢️ 布伦特原油 | 参考：xx美元/桶 | — |
 
-### Step 2: Present Result
-
-以单品种详情方式展示，包含当前价格、涨跌幅、日内高低点等。
+> 估算国际金价：约 $4,176/盎司（基于SGE 915.68元/克 ÷ USD/CNY 6.8195）
+```
 
 ---
 
